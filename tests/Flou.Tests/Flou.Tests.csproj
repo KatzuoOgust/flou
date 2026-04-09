@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Flou.Tests</AssemblyName>
+    <RootNamespace>Flou.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/Flou/Flou.csproj" />
+  </ItemGroup>
+
+</Project>
